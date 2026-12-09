@@ -2,19 +2,21 @@
 
 سایت شخصی دوزبانه (فارسی و انگلیسی) با HTML، CSS و کمی JavaScript ساده. بدون فریم‌ورک و بدون نیاز به build.
 
+**طراحی فعلی:** سبک محیط IDE (شبیه VS Code) با رنگ‌های بنفش و فیروزه‌ای، سایدبار درخت فایل‌ها، تب‌ها، مینی‌مپ، پالت فرمان (Ctrl/Cmd+K) و نمایش سوابق کاری به شکل `git log`.
+
 ## ساختار فایل‌ها
 
 ```
 erfan-site/
 ├── index.html          ← همه‌ی متن‌ها و محتوا اینجا هستند
 ├── css/style.css       ← ظاهر سایت (رنگ‌ها، فاصله‌ها، واکنش‌گرایی)
-├── js/main.js          ← دکمه‌ی تغییر زبان و منوی موبایل
+├── js/main.js          ← تغییر زبان، منوی موبایل، پالت فرمان و مینی‌مپ
 ├── assets/
 │   ├── erfan-headshot.webp / .jpg   ← عکس بهینه‌شده (۸۰۰×۱۰۰۰) که در صفحه استفاده می‌شود
 │   ├── erfan-headshot.png           ← عکس اصلی
 │   ├── og-image.jpg                 ← تصویر پیش‌نمایش هنگام اشتراک لینک
 │   ├── favicon.svg                  ← آیکون سایت (ER)
-│   └── fonts/                       ← فونت‌های Vazirmatn و Inter (محلی)
+│   └── fonts/                       ← فونت‌های Vazirmatn، Inter و JetBrains Mono (محلی)
 └── README.md
 ```
 
@@ -31,7 +33,7 @@ erfan-site/
 
 ## ویرایش پروژه‌ها
 
-در `index.html` دنبال کامنت `PROJECT CARDS — edit here` بگردید. هر پروژه یک بلوک `<article class="project-card">` است. الان ۶ پروژه در سایت هست: جهانک، سیتا، شارژ‌بان، پشمک علی‌بابا، آوا کارت و تیپورت.
+در `index.html` دنبال کامنت `PROJECT CARDS — edit here` بگردید. هر پروژه یک بلوک `<article class="tile card reveal c6 project">` است. الان ۶ پروژه در سایت هست: جهانک، سیتا، شارژ‌بان، پشمک علی‌بابا، آوا کارت و تیپورت.
 
 - **عنوان:** داخل `<h3 class="project-title">` دو نسخه دارد: `<span class="t-fa">` و `<span class="t-en">`.
 - **دامنه:** `<p class="project-domain">`

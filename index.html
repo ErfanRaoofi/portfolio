@@ -1,15 +1,13 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<html lang="fa" dir="rtl" class="no-js">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>عرفان رئوفی | توسعه‌دهنده فرانت‌اند</title>
   <meta name="description" content="عرفان رئوفی، توسعه‌دهنده فرانت‌اند با حدود ۷ سال تجربه و تخصص در Angular. پروژه‌های وردپرس، متن‌باز و بیشتر.">
   <meta name="author" content="Erfan Raoofi">
-  <meta name="theme-color" content="#0b0b0d">
+  <meta name="theme-color" content="#16161e">
   <link rel="canonical" href="https://erfanraoofi.ir/">
-
-  <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="عرفان رئوفی | توسعه‌دهنده فرانت‌اند">
   <meta property="og:description" content="توسعه‌دهنده فرانت‌اند با حدود ۷ سال تجربه و تخصص در Angular.">
@@ -18,478 +16,129 @@
   <meta property="og:locale" content="fa_IR">
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/erfan-headshot.webp" as="image" type="image/webp">
   <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="css/style.css">
-
-  <!-- Apply saved language before first paint to avoid flicker -->
   <script>
     (function () {
-      try {
-        if (localStorage.getItem('erfan-lang') === 'en') {
-          document.documentElement.lang = 'en';
-          document.documentElement.dir = 'ltr';
-        }
-      } catch (e) {}
+      var d = document.documentElement;
+      d.className = 'js';
+      try { if (localStorage.getItem('erfan-lang') === 'en') { d.lang = 'en'; d.dir = 'ltr'; } } catch (e) {}
     })();
   </script>
-
-  <!-- Structured data -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Erfan Raoofi",
-    "alternateName": "عرفان رئوفی",
-    "jobTitle": "Front-End Developer",
-    "worksFor": { "@type": "Organization", "name": "Demis Co." },
+    "@context": "https://schema.org", "@type": "Person", "name": "Erfan Raoofi", "alternateName": "عرفان رئوفی",
+    "jobTitle": "Front-End Developer", "worksFor": { "@type": "Organization", "name": "Demis Co." },
     "address": { "@type": "PostalAddress", "addressLocality": "Isfahan", "addressCountry": "IR" },
     "sameAs": ["https://www.linkedin.com/in/erfan-raoofi-9a43a3211/"]
   }
   </script>
 </head>
-<body id="top">
-  <a class="skip-link" href="#main">
-    <span class="t-fa">پرش به محتوای اصلی</span><span class="t-en">Skip to main content</span>
-  </a>
-
-  <!-- ======================= HEADER ======================= -->
-  <header class="site-header" id="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Erfan Raoofi">
-        <span class="brand-mark" aria-hidden="true">ER</span>
-        <span class="brand-name">
-          <span class="t-fa">عرفان رئوفی</span><span class="t-en">Erfan Raoofi</span>
-        </span>
-      </a>
-
-      <nav class="nav" id="nav" aria-label="Main">
-        <ul class="nav-list">
-          <li><a href="#about"><span class="t-fa">درباره من</span><span class="t-en">About</span></a></li>
-          <li><a href="#skills"><span class="t-fa">مهارت‌ها</span><span class="t-en">Skills</span></a></li>
-          <li><a href="#experience"><span class="t-fa">سوابق</span><span class="t-en">Experience</span></a></li>
-          <li><a href="#projects"><span class="t-fa">پروژه‌ها</span><span class="t-en">Projects</span></a></li>
-          <li><a href="#contact"><span class="t-fa">تماس</span><span class="t-en">Contact</span></a></li>
-        </ul>
-      </nav>
-
-      <div class="header-actions">
-        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch language to English">
-          <span class="lang-opt" data-lang="fa" lang="fa">فا</span>
-          <span class="lang-sep" aria-hidden="true"></span>
-          <span class="lang-opt" data-lang="en" lang="en">EN</span>
-        </button>
-        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="منو">
-          <span class="menu-bar" aria-hidden="true"></span>
-          <span class="menu-bar" aria-hidden="true"></span>
-        </button>
-      </div>
-    </div>
+<body id="body" class="v3b">
+  <a class="skip-link" href="#main"><span class="t-fa">پرش به محتوای اصلی</span><span class="t-en">Skip to main content</span></a>
+  <header class="titlebar" id="site-header">
+    <div class="tb-left"><button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="منو">
+          <span class="menu-bar" aria-hidden="true"></span><span class="menu-bar" aria-hidden="true"></span>
+        </button><span class="tb-dots" aria-hidden="true"><i></i><i></i><i></i></span><a class="brand" href="#top" aria-label="Erfan Raoofi"><span class="brand-mark" aria-hidden="true">ER</span><span class="brand-name"><span class="t-fa">عرفان رئوفی</span><span class="t-en">Erfan Raoofi</span></span></a></div>
+    <button class="palette-btn" type="button" data-open-palette aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="pb-text" lang="en">erfan-portfolio</span><kbd class="pb-k" lang="en">Ctrl K</kbd></button>
+    <div class="tb-right"><button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch language to English">
+          <span class="lang-opt" data-lang="fa" lang="fa">فا</span><span class="lang-sep" aria-hidden="true"></span><span class="lang-opt" data-lang="en" lang="en">EN</span>
+        </button></div>
+    <div class="progress" id="progress" aria-hidden="true"></div>
   </header>
+  <div class="activity" aria-hidden="true"><i class="on">▤</i><i>⌕</i><i>⎇</i><i>▣</i></div>
+  <nav class="sidebar nav" id="nav" aria-label="Main">
+    <p class="side-title" lang="en">EXPLORER</p>
+    <p class="side-root" lang="en">⌄ ERFAN-PORTFOLIO</p>
+    <ul class="tree"><li><a href="#top" data-spy="top"><span class="fi" aria-hidden="true">▤</span><span class="fn" lang="en">README.md</span><span class="fl"><span class="t-fa">خانه</span><span class="t-en">Home</span></span></a></li><li><a href="#about" data-spy="about"><span class="fi" aria-hidden="true">▤</span><span class="fn" lang="en">about.md</span><span class="fl"><span class="t-fa">درباره من</span><span class="t-en">About</span></span></a></li><li><a href="#skills" data-spy="skills"><span class="fi" aria-hidden="true">{}</span><span class="fn" lang="en">skills.json</span><span class="fl"><span class="t-fa">مهارت‌ها</span><span class="t-en">Skills</span></span></a></li><li><a href="#experience" data-spy="experience"><span class="fi" aria-hidden="true">⎇</span><span class="fn" lang="en">experience.git</span><span class="fl"><span class="t-fa">سوابق</span><span class="t-en">Experience</span></span></a></li><li><a href="#projects" data-spy="projects"><span class="fi" aria-hidden="true">TS</span><span class="fn" lang="en">projects.ts</span><span class="fl"><span class="t-fa">پروژه‌ها</span><span class="t-en">Projects</span></span></a></li><li><a href="#contact" data-spy="contact"><span class="fi" aria-hidden="true">TS</span><span class="fn" lang="en">contact.ts</span><span class="fl"><span class="t-fa">تماس</span><span class="t-en">Contact</span></span></a></li></ul>
+  </nav>
+  <div class="tabs" aria-hidden="true"><a class="tab" href="#top" data-spy="top" tabindex="-1"><span class="fn" lang="en">README.md</span><span class="x" aria-hidden="true">×</span></a><a class="tab" href="#about" data-spy="about" tabindex="-1"><span class="fn" lang="en">about.md</span><span class="x" aria-hidden="true">×</span></a><a class="tab" href="#skills" data-spy="skills" tabindex="-1"><span class="fn" lang="en">skills.json</span><span class="x" aria-hidden="true">×</span></a><a class="tab" href="#experience" data-spy="experience" tabindex="-1"><span class="fn" lang="en">experience.git</span><span class="x" aria-hidden="true">×</span></a><a class="tab" href="#projects" data-spy="projects" tabindex="-1"><span class="fn" lang="en">projects.ts</span><span class="x" aria-hidden="true">×</span></a><a class="tab" href="#contact" data-spy="contact" tabindex="-1"><span class="fn" lang="en">contact.ts</span><span class="x" aria-hidden="true">×</span></a></div>
+  <div class="crumbs" aria-hidden="true" dir="ltr"><span lang="en">erfan-portfolio</span> › <span id="crumb-file" lang="en">README.md</span></div>
+  <div class="minimap" id="minimap" aria-hidden="true"><div class="mm-bars" id="mm-bars"></div><div class="mm-view" id="mm-view"></div></div>
 
-  <main id="main">
-    <!-- ======================= HERO ======================= -->
-    <section class="hero" aria-labelledby="hero-name">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <p class="eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span class="t-fa">توسعه‌دهنده فرانت‌اند</span><span class="t-en">Front-End Developer</span>
-          </p>
-          <h1 class="hero-name" id="hero-name">
-            <span class="t-fa">عرفان رئوفی</span><span class="t-en">Erfan Raoofi</span>
-          </h1>
-          <p class="hero-tagline">
-            <span class="t-fa">حدود ۷ سال است که از دنیای فرانت‌اند شروع کرده‌ام و در این مسیر پروژه‌های زیادی ساخته‌ام؛ با تمرکز ویژه روی Angular.</span>
-            <span class="t-en">About 7 years in frontend, and many projects along the way — with a strong focus on Angular.</span>
-          </p>
+  <main id="main" class="editor">
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <div class="bento">
+        <div class="tile c7 hero-main reveal" style="--d:0" data-mm>
+          <p class="eyebrow"><span class="dot"></span><span class="t-fa">توسعه‌دهنده فرانت‌اند</span><span class="t-en">Front-End Developer</span></p>
+          <h1 class="hero-name" id="hero-name"><span class="t-fa">عرفان رئوفی</span><span class="t-en">Erfan Raoofi</span></h1>
+          <blockquote class="hero-tagline"><span class="t-fa">حدود ۷ سال است که از دنیای فرانت‌اند شروع کرده‌ام و در این مسیر پروژه‌های زیادی ساخته‌ام؛ با تمرکز ویژه روی Angular.</span><span class="t-en">About 7 years in frontend, and many projects along the way — with a strong focus on Angular.</span></blockquote>
           <div class="hero-cta">
-            <a class="btn btn-primary" href="#projects">
-              <span class="t-fa">مشاهده پروژه‌ها</span><span class="t-en">View projects</span>
-            </a>
-            <a class="btn btn-ghost" href="#contact">
-              <span class="t-fa">تماس با من</span><span class="t-en">Get in touch</span>
-            </a>
+            <a class="btn btn-primary" href="#projects"><span class="t-fa">مشاهده پروژه‌ها</span><span class="t-en">View projects</span></a>
+            <a class="btn btn-ghost" href="#contact"><span class="t-fa">تماس با من</span><span class="t-en">Get in touch</span></a>
+            <button class="btn btn-key" type="button" data-open-palette><kbd>Ctrl</kbd><kbd>K</kbd></button>
           </div>
           <ul class="hero-meta">
-            <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-              <span class="t-fa">اصفهان، ایران</span><span class="t-en">Isfahan, Iran</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>
-              <span class="t-fa">توسعه‌دهنده فرانت‌اند در <bdi>Demis Co.</bdi></span><span class="t-en">Frontend Developer at Demis Co.</span>
-            </li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="t-fa">اصفهان، ایران</span><span class="t-en">Isfahan, Iran</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg><span class="t-fa">توسعه‌دهنده فرانت‌اند در <bdi>Demis Co.</bdi></span><span class="t-en">Frontend Developer at Demis Co.</span></li>
           </ul>
         </div>
-
-        <div class="hero-photo">
-          <div class="photo-frame">
-            <picture>
-              <source srcset="assets/erfan-headshot.webp" type="image/webp">
-              <img src="assets/erfan-headshot.jpg" width="800" height="1000"
-                   alt="پرتره عرفان رئوفی" fetchpriority="high" decoding="async">
-            </picture>
-          </div>
-          <div class="photo-badge" aria-hidden="true">
-            <span class="photo-badge-num"><span class="t-fa">۷+</span><span class="t-en">7+</span></span>
-            <span class="photo-badge-label"><span class="t-fa">سال تجربه</span><span class="t-en">years of experience</span></span>
-          </div>
-        </div>
+        <div class="tile c5 hero-photo reveal" style="--d:1" data-mm><div class="card-tab"><span class="file-ic" aria-hidden="true">▤</span><span lang="en">preview</span></div>
+          <div class="photo-wrap"><picture><source srcset="assets/erfan-headshot.webp" type="image/webp"><img src="assets/erfan-headshot.jpg" width="800" height="1000" alt="پرتره عرفان رئوفی" fetchpriority="high" decoding="async"></picture><div class="photo-badge" aria-hidden="true"><b><span class="t-fa">۷+</span><span class="t-en">7+</span></b><span><span class="t-fa">سال تجربه</span><span class="t-en">years of experience</span></span></div></div></div>
+        <div class="tile card reveal c12" style="--d:2" data-mm><div class="card-tab"><span class="file-ic" aria-hidden="true">{}</span>profile.json</div><div class="code lines hero-code" dir="ltr"><div class="ln"><span class="p">{</span></div><div class="ln">  <span class="k">"name"</span><span class="p">:</span> <span class="s">"<bdi><span class="t-fa">عرفان رئوفی</span><span class="t-en">Erfan Raoofi</span></bdi>"</span><span class="p">,</span></div><div class="ln">  <span class="k">"role"</span><span class="p">:</span> <span class="s">"<bdi><span class="t-fa">توسعه‌دهنده فرانت‌اند</span><span class="t-en">Front-End Developer</span></bdi>"</span><span class="p">,</span></div><div class="ln">  <span class="k">"company"</span><span class="p">:</span> <span class="s">"Demis Co."</span><span class="p">,</span></div><div class="ln">  <span class="k">"location"</span><span class="p">:</span> <span class="s">"<bdi><span class="t-fa">اصفهان، ایران</span><span class="t-en">Isfahan, Iran</span></bdi>"</span><span class="p">,</span></div><div class="ln">  <span class="k">"experience"</span><span class="p">:</span> <span class="s">"<bdi><span class="t-fa">حدود ۷ سال</span><span class="t-en">About 7 years</span></bdi>"</span><span class="p">,</span></div><div class="ln">  <span class="k">"expertise"</span><span class="p">:</span> <span class="s">"Angular"</span><span class="p">,</span></div><div class="ln">  <span class="k">"also"</span><span class="p">:</span> <span class="p">[</span><span class="s">"WordPress"</span><span class="p">,</span> <span class="s">"Open Source"</span><span class="p">]</span></div><div class="ln"><span class="p">}</span></div></div></div>
       </div>
     </section>
-
-    <!-- ======================= ABOUT ======================= -->
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="container about-grid">
-        <div class="section-head">
-          <p class="section-kicker"><span class="t-fa">۰۱ — معرفی</span><span class="t-en">01 — Introduction</span></p>
-          <h2 class="section-title" id="about-title"><span class="t-fa">درباره من</span><span class="t-en">About me</span></h2>
-        </div>
-        <div class="about-body">
-          <p class="lead">
-            <span class="t-fa">من عرفان رئوفی هستم، توسعه‌دهنده فرانت‌اند. کارم را از فرانت‌اند شروع کردم و در این چند سال پروژه‌های زیادی را به سرانجام رسانده‌ام.</span>
-            <span class="t-en">I’m Erfan Raoofi, a front-end developer. I started out in frontend and over the years I’ve delivered many projects.</span>
-          </p>
-          <p>
-            <span class="t-fa">تخصص اصلی من Angular است و به آن آشنایی کامل دارم. در کنار آن، روی پروژه‌های وردپرس و پروژه‌های متن‌باز (Open Source) هم کار کرده‌ام. برایم مهم است که رابط‌های کاربری تمیز، سریع و واکنش‌گرا بسازم؛ رابط‌هایی که هم برای کاربر خوشایند باشند و هم کدی مرتب و قابل نگهداری پشتشان باشد.</span>
-            <span class="t-en">My core expertise is Angular, which I know thoroughly. Alongside it, I’ve worked on WordPress projects and open-source projects. I care about building clean, fast and responsive interfaces — pleasant for users, with tidy, maintainable code behind them.</span>
-          </p>
-          <dl class="facts">
-            <div class="fact">
-              <dt><span class="t-fa">موقعیت</span><span class="t-en">Location</span></dt>
-              <dd><span class="t-fa">اصفهان، ایران</span><span class="t-en">Isfahan, Iran</span></dd>
-            </div>
-            <div class="fact">
-              <dt><span class="t-fa">تخصص اصلی</span><span class="t-en">Core expertise</span></dt>
-              <dd><span lang="en">Angular</span></dd>
-            </div>
-            <div class="fact">
-              <dt><span class="t-fa">تجربه</span><span class="t-en">Experience</span></dt>
-              <dd><span class="t-fa">حدود ۷ سال</span><span class="t-en">About 7 years</span></dd>
-            </div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================= SKILLS ======================= -->
-    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
-      <div class="container">
-        <div class="section-head section-head-row">
-          <div>
-            <p class="section-kicker"><span class="t-fa">۰۲ — توانمندی‌ها</span><span class="t-en">02 — Capabilities</span></p>
-            <h2 class="section-title" id="skills-title"><span class="t-fa">مهارت‌ها</span><span class="t-en">Skills</span></h2>
-          </div>
-        </div>
-
-        <div class="skills-grid">
-          <!-- Featured skill -->
-          <article class="skill skill-featured">
-            <div class="skill-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 2 3.5 5l1.3 11.2L12 22l7.2-5.8L20.5 5 12 2z"/><path d="m12 5.5-4.6 10.3h1.8l.9-2.3h3.8l.9 2.3h1.8L12 5.5zm-1.2 6.4L12 8.9l1.2 3h-2.4z"/></svg>
-            </div>
-            <h3 class="skill-name" lang="en">Angular</h3>
-            <p class="skill-desc">
-              <span class="t-fa">تخصص اصلی و آشنایی کامل</span>
-              <span class="t-en">Core expertise — thorough command</span>
-            </p>
-            <span class="skill-tag"><span class="t-fa">تخصص اصلی</span><span class="t-en">Core</span></span>
-          </article>
-
-          <ul class="skill-list">
-            <li class="skill"><span lang="en">TypeScript</span></li>
-            <li class="skill"><span lang="en">JavaScript</span></li>
-            <li class="skill"><span lang="en">HTML5</span></li>
-            <li class="skill"><span lang="en">CSS3 / SCSS</span></li>
-            <li class="skill"><span lang="en">RxJS</span></li>
-            <li class="skill"><span lang="en">WordPress</span></li>
-            <li class="skill"><span lang="en">Git</span></li>
-            <li class="skill"><span class="t-fa">طراحی واکنش‌گرا</span><span class="t-en">Responsive Design</span></li>
-            <li class="skill"><span class="t-fa">متن‌باز</span><span class="t-en">Open Source</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================= EXPERIENCE ======================= -->
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="section-kicker"><span class="t-fa">۰۳ — مسیر حرفه‌ای</span><span class="t-en">03 — Career</span></p>
-          <h2 class="section-title" id="experience-title"><span class="t-fa">سوابق</span><span class="t-en">Experience</span></h2>
-        </div>
-
-        <div class="exp-grid">
-          <div class="exp-summary">
-            <p class="exp-big"><span class="t-fa">۷+</span><span class="t-en">7+</span></p>
-            <p class="exp-big-label"><span class="t-fa">سال تجربه در فرانت‌اند</span><span class="t-en">years of frontend experience</span></p>
-            <p class="exp-text">
-              <span class="t-fa">از فرانت‌اند شروع کردم و در طول این سال‌ها روی پروژه‌های متعددی کار کرده‌ام؛ از اپلیکیشن‌های Angular گرفته تا وب‌سایت‌های وردپرسی و پروژه‌های متن‌باز.</span>
-              <span class="t-en">I began in frontend and over these years I’ve worked on many projects — from Angular applications to WordPress sites and open-source projects.</span>
-            </p>
-          </div>
-
-          <div class="exp-cols">
-            <div class="timeline-block">
-              <h3 class="timeline-title"><span class="t-fa">تجربه کاری</span><span class="t-en">Work experience</span></h3>
-              <ol class="timeline">
-                <li class="timeline-item">
-                  <span class="timeline-dot" aria-hidden="true"></span>
-                  <p class="timeline-date"><span class="t-fa">ژانویه ۲۰۲۰ — اکنون</span><span class="t-en">Jan 2020 — Present</span></p>
-                  <h4 class="timeline-role"><span class="t-fa">توسعه‌دهنده فرانت‌اند</span><span class="t-en">Frontend Developer</span></h4>
-                  <p class="timeline-org"><span lang="en">Demis Co.</span> · <span class="t-fa">اصفهان</span><span class="t-en">Isfahan</span></p>
-                </li>
-              </ol>
-            </div>
-
-            <div class="timeline-block">
-              <h3 class="timeline-title"><span class="t-fa">تحصیلات</span><span class="t-en">Education</span></h3>
-              <ol class="timeline">
-                <li class="timeline-item">
-                  <span class="timeline-dot" aria-hidden="true"></span>
-                  <p class="timeline-date"><span class="t-fa">۲۰۱۸ — ۲۰۲۱</span><span class="t-en">2018 — 2021</span></p>
-                  <h4 class="timeline-role"><span class="t-fa">کارشناسی ارشد مهندسی نرم‌افزار کامپیوتر</span><span class="t-en">Master’s, Computer Software Engineering</span></h4>
-                  <p class="timeline-org"><span class="t-fa">دانشگاه شیخ بهایی</span><span class="t-en">Sheikh Bahaei University</span></p>
-                </li>
-                <li class="timeline-item">
-                  <span class="timeline-dot" aria-hidden="true"></span>
-                  <p class="timeline-date"><span class="t-fa">۲۰۱۴ — ۲۰۱۸</span><span class="t-en">2014 — 2018</span></p>
-                  <h4 class="timeline-role"><span class="t-fa">کارشناسی فناوری اطلاعات و ارتباطات</span><span class="t-en">Bachelor’s, Information &amp; Communication Technology</span></h4>
-                  <p class="timeline-org"><span class="t-fa">مؤسسه آموزش عالی سپاهان</span><span class="t-en">Sepahan Institute of Higher Education</span></p>
-                </li>
-              </ol>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================= PROJECTS ======================= -->
-    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="section-kicker"><span class="t-fa">۰۴ — نمونه‌کارها</span><span class="t-en">04 — Work</span></p>
-          <h2 class="section-title" id="projects-title"><span class="t-fa">پروژه‌ها</span><span class="t-en">Projects</span></h2>
-        </div>
-
-        <!--
-          PROJECT CARDS — edit here.
-          To add a project: duplicate one <article class="project-card"> block.
-          To remove one: delete the whole <article> block.
-          Put the card image (about 800px wide, WebP) in assets/projects/.
-        -->
-        <div class="projects-grid">
-          <article class="project-card">
-            <a class="project-thumb" aria-labelledby="pt-jahanak" href="https://jahanak.com/" target="_blank" rel="noopener noreferrer">
-              <img src="assets/projects/jahanak.webp" width="800" height="500" loading="lazy" decoding="async"
-                   alt="صفحه‌ی اصلی سایت جهانک با فرم جست‌وجوی هتل" data-alt-fa="صفحه‌ی اصلی سایت جهانک با فرم جست‌وجوی هتل" data-alt-en="Jahanak homepage with the hotel search form">
-            </a>
-            <div class="project-body">
-              <h3 class="project-title" id="pt-jahanak"><span class="t-fa">جهانک</span><span class="t-en">Jahanak</span></h3>
-              <p class="project-domain" lang="en">jahanak.com</p>
-              <p class="project-desc">
-                <span class="t-fa">سامانه‌ی آنلاین سفر برای رزرو هتل و خرید بلیط هواپیما، اتوبوس و قطار.</span>
-                <span class="t-en">An online travel platform for booking hotels and buying flight, bus and train tickets.</span>
-              </p>
-              <ul class="project-tags" aria-label="Technologies">
-                <li lang="en">Angular</li>
-              </ul>
-              <a class="project-link" href="https://jahanak.com/" target="_blank" rel="noopener noreferrer">
-                <span class="t-fa">مشاهده سایت</span><span class="t-en">Visit site</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <a class="project-thumb" aria-labelledby="pt-cita" href="https://cita.ir/" target="_blank" rel="noopener noreferrer">
-              <img src="assets/projects/cita.webp" width="800" height="500" loading="lazy" decoding="async"
-                   alt="صفحه‌ی اصلی سایت سیتا برای رزرو هتل" data-alt-fa="صفحه‌ی اصلی سایت سیتا برای رزرو هتل" data-alt-en="Cita hotel booking homepage">
-            </a>
-            <div class="project-body">
-              <h3 class="project-title" id="pt-cita"><span class="t-fa">سیتا</span><span class="t-en">Cita</span></h3>
-              <p class="project-domain" lang="en">cita.ir</p>
-              <p class="project-desc">
-                <span class="t-fa">سامانه‌ی رزرو هتل‌های داخلی و خارجی با پشتیبانی ۲۴ ساعته.</span>
-                <span class="t-en">A booking platform for domestic and international hotels, with 24-hour support.</span>
-              </p>
-              <ul class="project-tags" aria-label="Technologies">
-                <li lang="en">Angular</li>
-              </ul>
-              <a class="project-link" href="https://cita.ir/" target="_blank" rel="noopener noreferrer">
-                <span class="t-fa">مشاهده سایت</span><span class="t-en">Visit site</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <a class="project-thumb" aria-labelledby="pt-charge-ban" href="https://charge-ban.ir/" target="_blank" rel="noopener noreferrer">
-              <img src="assets/projects/charge-ban.webp" width="800" height="500" loading="lazy" decoding="async" alt="">
-            </a>
-            <div class="project-body">
-              <h3 class="project-title" id="pt-charge-ban"><span class="t-fa">شارژ‌بان</span><span class="t-en">Charge-Ban</span></h3>
-              <p class="project-domain" lang="en">charge-ban.ir</p>
-              <p class="project-desc">
-                <span class="t-fa">یکی از پروژه‌هایی که در بخش فرانت‌اند روی آن کار کرده‌ام.</span>
-                <span class="t-en">One of the projects I worked on as a frontend developer.</span>
-              </p>
-              <a class="project-link" href="https://charge-ban.ir/" target="_blank" rel="noopener noreferrer">
-                <span class="t-fa">مشاهده سایت</span><span class="t-en">Visit site</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <a class="project-thumb" aria-labelledby="pt-alibabapashmak" href="https://alibabapashmak.com/" target="_blank" rel="noopener noreferrer">
-              <img src="assets/projects/alibabapashmak.webp" width="800" height="500" loading="lazy" decoding="async"
-                   alt="صفحه‌ی اصلی فروشگاه پشمک علی‌بابا" data-alt-fa="صفحه‌ی اصلی فروشگاه پشمک علی‌بابا" data-alt-en="Ali Baba Cotton Candy store homepage">
-            </a>
-            <div class="project-body">
-              <h3 class="project-title" id="pt-alibabapashmak"><span class="t-fa">پشمک علی‌بابا</span><span class="t-en">Ali Baba Cotton Candy</span></h3>
-              <p class="project-domain" lang="en">alibabapashmak.com</p>
-              <p class="project-desc">
-                <span class="t-fa">فروشگاه اینترنتی پشمک علی‌بابا، تولیدکننده‌ی پشمک در استان چهارمحال و بختیاری.</span>
-                <span class="t-en">Online store of Ali Baba Cotton Candy, a cotton candy producer in Chaharmahal and Bakhtiari province.</span>
-              </p>
-              <ul class="project-tags" aria-label="Technologies">
-                <li lang="en">WordPress</li>
-              </ul>
-              <a class="project-link" href="https://alibabapashmak.com/" target="_blank" rel="noopener noreferrer">
-                <span class="t-fa">مشاهده سایت</span><span class="t-en">Visit site</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <a class="project-thumb" aria-labelledby="pt-avacard" href="https://app.avacard.ir/" target="_blank" rel="noopener noreferrer">
-              <img src="assets/projects/avacard.webp" width="800" height="500" loading="lazy" decoding="async" alt="">
-            </a>
-            <div class="project-body">
-              <h3 class="project-title" id="pt-avacard"><span class="t-fa">آوا کارت</span><span class="t-en">AvaCard</span></h3>
-              <p class="project-domain" lang="en">app.avacard.ir</p>
-              <p class="project-desc">
-                <span class="t-fa">یکی از پروژه‌هایی که در بخش فرانت‌اند روی آن کار کرده‌ام.</span>
-                <span class="t-en">One of the projects I worked on as a frontend developer.</span>
-              </p>
-              <a class="project-link" href="https://app.avacard.ir/" target="_blank" rel="noopener noreferrer">
-                <span class="t-fa">مشاهده سایت</span><span class="t-en">Visit site</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <a class="project-thumb" aria-labelledby="pt-tport" href="https://app.tport.ir/" target="_blank" rel="noopener noreferrer">
-              <img src="assets/projects/tport.webp" width="800" height="500" loading="lazy" decoding="async"
-                   alt="صفحه‌ی ورود سامانه‌ی تیپورت" data-alt-fa="صفحه‌ی ورود سامانه‌ی تیپورت" data-alt-en="TPORT platform login page">
-            </a>
-            <div class="project-body">
-              <h3 class="project-title" id="pt-tport"><span class="t-fa">تیپورت</span><span class="t-en">TPORT</span></h3>
-              <p class="project-domain" lang="en">app.tport.ir</p>
-              <p class="project-desc">
-                <span class="t-fa">سامانه‌ی تیپورت، متعلق به شرکت فناوران گردشگری سرآمد.</span>
-                <span class="t-en">The TPORT platform, owned by Sarāmad Tourism Technology Company.</span>
-              </p>
-              <ul class="project-tags" aria-label="Technologies">
-                <li lang="en">Angular</li>
-              </ul>
-              <a class="project-link" href="https://app.tport.ir/" target="_blank" rel="noopener noreferrer">
-                <span class="t-fa">مشاهده سایت</span><span class="t-en">Visit site</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-              </a>
-            </div>
-          </article>
-        </div>
-
-        <p class="projects-more">
-          <span class="t-fa">و پروژه‌های دیگر…</span><span class="t-en">And more…</span>
-          <a href="https://github.com/ErfanRaoofi" target="_blank" rel="noopener noreferrer">
-            <span class="t-fa">مشاهده در گیت‌هاب</span><span class="t-en">See them on GitHub</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </p>
-      </div>
-    </section>
-
-    <!-- ======================= CONTACT ======================= -->
-    <section class="section contact" id="contact" aria-labelledby="contact-title">
-      <div class="contact-glow" aria-hidden="true"></div>
-      <div class="container contact-grid">
-        <div class="section-head">
-          <p class="section-kicker"><span class="t-fa">۰۵ — ارتباط</span><span class="t-en">05 — Contact</span></p>
-          <h2 class="section-title" id="contact-title"><span class="t-fa">بیایید با هم کار کنیم</span><span class="t-en">Let’s work together</span></h2>
-          <p class="section-sub">
-            <span class="t-fa">برای همکاری در پروژه‌های فرانت‌اند یا گفت‌وگو درباره Angular، از راه‌های زیر با من در تماس باشید.</span>
-            <span class="t-en">For frontend collaborations or a chat about Angular, reach me through any of the channels below.</span>
-          </p>
-        </div>
-
-        <!-- CONTACT LINKS — edit href values here -->
-        <ul class="contact-list">
-          <li>
-            <a class="contact-item" href="mailto:erfan.raoofi@gmail.com">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-              </span>
-              <span class="contact-text">
-                <span class="contact-label"><span class="t-fa">ایمیل</span><span class="t-en">Email</span></span>
-                <span class="contact-value" lang="en">erfan.raoofi@gmail.com</span>
-              </span>
-              <svg class="contact-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
-          </li>
-          <li>
-            <a class="contact-item" href="https://github.com/ErfanRaoofi" target="_blank" rel="noopener noreferrer">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
-              </span>
-              <span class="contact-text">
-                <span class="contact-label"><span lang="en">GitHub</span></span>
-                <span class="contact-value" lang="en">github.com/ErfanRaoofi</span>
-              </span>
-              <svg class="contact-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
-          </li>
-          <li>
-            <a class="contact-item" href="https://www.linkedin.com/in/erfan-raoofi-9a43a3211/" target="_blank" rel="noopener noreferrer">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-              </span>
-              <span class="contact-text">
-                <span class="contact-label"><span lang="en">LinkedIn</span></span>
-                <span class="contact-value" lang="en">linkedin.com/in/<wbr>erfan&#8209;raoofi&#8209;9a43a3211</span>
-              </span>
-              <svg class="contact-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
-          </li>
-        </ul>
-      </div>
-    </section>
+    <section class="section" id="about" aria-labelledby="about-title"><div class="container-in">
+      <div class="sec-head reveal" data-mm><p class="section-kicker"><span class="t-fa">۰۱ — معرفی</span><span class="t-en">01 — Introduction</span></p><h2 class="section-title" id="about-title"><span class="t-fa">درباره من</span><span class="t-en">About me</span></h2></div>
+      <div class="bento">
+        <div class="tile card reveal c8" style="--d:0" data-mm><div class="card-tab"><span class="file-ic" aria-hidden="true">{}</span>about.md</div><div class="md lines"><p class="lead"><span class="t-fa">من عرفان رئوفی هستم، توسعه‌دهنده فرانت‌اند. کارم را از فرانت‌اند شروع کردم و در این چند سال پروژه‌های زیادی را به سرانجام رسانده‌ام.</span><span class="t-en">I’m Erfan Raoofi, a front-end developer. I started out in frontend and over the years I’ve delivered many projects.</span></p><p><span class="t-fa">تخصص اصلی من Angular است و به آن آشنایی کامل دارم. در کنار آن، روی پروژه‌های وردپرس و پروژه‌های متن‌باز (Open Source) هم کار کرده‌ام. برایم مهم است که رابط‌های کاربری تمیز، سریع و واکنش‌گرا بسازم؛ رابط‌هایی که هم برای کاربر خوشایند باشند و هم کدی مرتب و قابل نگهداری پشتشان باشد.</span><span class="t-en">My core expertise is Angular, which I know thoroughly. Alongside it, I’ve worked on WordPress projects and open-source projects. I care about building clean, fast and responsive interfaces — pleasant for users, with tidy, maintainable code behind them.</span></p></div></div>
+        <div class="tile card reveal c4" style="--d:1" data-mm><div class="card-tab"><span class="file-ic" aria-hidden="true">{}</span>facts.json</div><dl class="facts lines"><div class=fact><dt><span class="t-fa">موقعیت</span><span class="t-en">Location</span></dt><dd><span class="t-fa">اصفهان، ایران</span><span class="t-en">Isfahan, Iran</span></dd></div><div class=fact><dt><span class="t-fa">تخصص اصلی</span><span class="t-en">Core expertise</span></dt><dd><span lang="en">Angular</span></dd></div><div class=fact><dt><span class="t-fa">تجربه</span><span class="t-en">Experience</span></dt><dd><span class="t-fa">حدود ۷ سال</span><span class="t-en">About 7 years</span></dd></div></dl></div>
+      </div></div></section>
+    <section class="section" id="skills" aria-labelledby="skills-title"><div class="container-in">
+      <div class="sec-head reveal" data-mm><p class="section-kicker"><span class="t-fa">۰۲ — توانمندی‌ها</span><span class="t-en">02 — Capabilities</span></p><h2 class="section-title" id="skills-title"><span class="t-fa">مهارت‌ها</span><span class="t-en">Skills</span></h2></div>
+      <div class="bento">
+        <div class="tile ext c4 reveal" style="--d:0" data-mm><div class="ext-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 3.5 5l1.3 11.2L12 22l7.2-5.8L20.5 5 12 2z"/><path d="m12 5.5-4.6 10.3h1.8l.9-2.3h3.8l.9 2.3h1.8L12 5.5zm-1.2 6.4L12 8.9l1.2 3h-2.4z"/></svg></div>
+          <h3 class="skill-name" lang="en">Angular</h3><p class="skill-desc"><span class="t-fa">تخصص اصلی و آشنایی کامل</span><span class="t-en">Core expertise — thorough command</span></p>
+          <span class="skill-tag"><span class="t-fa">تخصص اصلی</span><span class="t-en">Core</span></span></div>
+        <div class="tile card reveal c8" style="--d:1" data-mm><div class="card-tab"><span class="file-ic" aria-hidden="true">{}</span>skills.json</div><div class="code lines" dir="ltr"><div class="ln"><span class="p">{</span></div><div class="ln">  <span class="k">"core"</span><span class="p">:</span> <span class="s">"Angular"</span><span class="p">,</span></div><div class="ln">  <span class="k">"skills"</span><span class="p">:</span> <span class="p">[</span></div><div class="ln">    <span class="s">"<span lang="en">TypeScript</span>"</span><span class="p">,</span></div><div class="ln">    <span class="s">"<span lang="en">JavaScript</span>"</span><span class="p">,</span></div><div class="ln">    <span class="s">"<span lang="en">HTML5</span>"</span><span class="p">,</span></div><div class="ln">    <span class="s">"<span lang="en">CSS3 / SCSS</span>"</span><span class="p">,</span></div><div class="ln">    <span class="s">"<span lang="en">RxJS</span>"</span><span class="p">,</span></div><div class="ln">    <span class="s">"<span lang="en">WordPress</span>"</span><span class="p">,</span></div><div class="ln">    <span class="s">"<span lang="en">Git</span>"</span><span class="p">,</span></div><div class="ln">    <span class="s">"<span class="t-fa">طراحی واکنش‌گرا</span><span class="t-en">Responsive Design</span>"</span><span class="p">,</span></div><div class="ln">    <span class="s">"<span class="t-fa">متن‌باز</span><span class="t-en">Open Source</span>"</span></div><div class="ln">  <span class="p">]</span></div><div class="ln"><span class="p">}</span></div></div></div>
+      </div></div></section>
+    <section class="section" id="experience" aria-labelledby="experience-title"><div class="container-in">
+      <div class="sec-head reveal" data-mm><p class="section-kicker"><span class="t-fa">۰۳ — مسیر حرفه‌ای</span><span class="t-en">03 — Career</span></p><h2 class="section-title" id="experience-title"><span class="t-fa">سوابق</span><span class="t-en">Experience</span></h2></div>
+      <div class="bento">
+        <div class="tile c4 exp-summary reveal" style="--d:0" data-mm><p class="exp-big"><span class="t-fa">۷+</span><span class="t-en">7+</span></p><p class="exp-big-label"><span class="t-fa">سال تجربه در فرانت‌اند</span><span class="t-en">years of frontend experience</span></p><p class="exp-text"><span class="t-fa">از فرانت‌اند شروع کردم و در طول این سال‌ها روی پروژه‌های متعددی کار کرده‌ام؛ از اپلیکیشن‌های Angular گرفته تا وب‌سایت‌های وردپرسی و پروژه‌های متن‌باز.</span><span class="t-en">I began in frontend and over these years I’ve worked on many projects — from Angular applications to WordPress sites and open-source projects.</span></p></div>
+        <div class="tile card reveal c8" style="--d:1" data-mm><div class="card-tab"><span class="file-ic" aria-hidden="true">{}</span>git log --graph</div><ol class="gitlog"><li class="commit reveal"><span class="node head" aria-hidden="true"></span><div class="c-body"><p class="c-date"><span class="t-fa">ژانویه ۲۰۲۰ — اکنون</span><span class="t-en">Jan 2020 — Present</span></p><h4 class="c-msg"><span class="t-fa">توسعه‌دهنده فرانت‌اند</span><span class="t-en">Frontend Developer</span></h4><p class="c-org"><span lang="en">Demis Co.</span> · <span class="t-fa">اصفهان</span><span class="t-en">Isfahan</span></p><span class="c-tag head" lang="en">HEAD → main</span><span class="c-tag"><span class="t-fa">تجربه کاری</span><span class="t-en">Work experience</span></span></div></li><li class="commit reveal"><span class="node" aria-hidden="true"></span><div class="c-body"><p class="c-date"><span class="t-fa">۲۰۱۸ — ۲۰۲۱</span><span class="t-en">2018 — 2021</span></p><h4 class="c-msg"><span class="t-fa">کارشناسی ارشد مهندسی نرم‌افزار کامپیوتر</span><span class="t-en">Master’s, Computer Software Engineering</span></h4><p class="c-org"><span class="t-fa">دانشگاه شیخ بهایی</span><span class="t-en">Sheikh Bahaei University</span></p><span class="c-tag"><span class="t-fa">تحصیلات</span><span class="t-en">Education</span></span></div></li><li class="commit reveal"><span class="node" aria-hidden="true"></span><div class="c-body"><p class="c-date"><span class="t-fa">۲۰۱۴ — ۲۰۱۸</span><span class="t-en">2014 — 2018</span></p><h4 class="c-msg"><span class="t-fa">کارشناسی فناوری اطلاعات و ارتباطات</span><span class="t-en">Bachelor’s, Information &amp; Communication Technology</span></h4><p class="c-org"><span class="t-fa">مؤسسه آموزش عالی سپاهان</span><span class="t-en">Sepahan Institute of Higher Education</span></p><span class="c-tag"><span class="t-fa">تحصیلات</span><span class="t-en">Education</span></span></div></li></ol></div>
+      </div></div></section>
+    <section class="section" id="projects" aria-labelledby="projects-title"><div class="container-in">
+      <div class="sec-head reveal" data-mm><p class="section-kicker"><span class="t-fa">۰۴ — نمونه‌کارها</span><span class="t-en">04 — Work</span></p><h2 class="section-title" id="projects-title"><span class="t-fa">پروژه‌ها</span><span class="t-en">Projects</span></h2></div>
+      <div class="bento"><article class="tile card reveal c6 project" style="--d:0" data-mm><div class="card-tab"><span class="file-ic" aria-hidden="true">{}</span>jahanak.ts</div><a class="project-thumb" tabindex="-1" aria-hidden="true" href="https://jahanak.com/" target="_blank" rel="noopener noreferrer"><span class="chrome"><i></i><i></i><i></i></span><img src="assets/projects/jahanak.webp" width="800" height="500" loading="lazy" decoding="async" alt="صفحه‌ی اصلی سایت جهانک با فرم جست‌وجوی هتل" data-alt-fa="صفحه‌ی اصلی سایت جهانک با فرم جست‌وجوی هتل" data-alt-en="Jahanak homepage with the hotel search form"></a>
+          <div class="code lines" dir="ltr"><div class="ln"><span class="kw">export const</span> <span class="v">jahanak</span><span class="p">:</span> <span class="t">Project</span> <span class="p">=</span> <span class="p">{</span></div><div class="ln">  <span class="k">"name"</span><span class="p">:</span> <span class="s">"<bdi><span class="t-fa">جهانک</span><span class="t-en">Jahanak</span></bdi>"</span><span class="p">,</span></div><div class="ln">  <span class="k">"url"</span><span class="p">:</span> <a class="s" lang="en" href="https://jahanak.com/" target="_blank" rel="noopener noreferrer">"jahanak.com"</a><span class="p">,</span></div><div class="ln">  <span class="k">"stack"</span><span class="p">:</span> <span class="p">[</span><span class="s">"Angular"</span><span class="p">]</span><span class="p">,</span></div><div class="ln"><span class="p">};</span></div></div>
+          <div class="project-body"><h3 class="project-title" id="pt-jahanak"><span class="t-fa">جهانک</span><span class="t-en">Jahanak</span></h3><p class="project-desc"><span class="t-fa">سامانه‌ی آنلاین سفر برای رزرو هتل و خرید بلیط هواپیما، اتوبوس و قطار.</span><span class="t-en">An online travel platform for booking hotels and buying flight, bus and train tickets.</span></p>
+          <a class="project-link" href="https://jahanak.com/" target="_blank" rel="noopener noreferrer" aria-labelledby="pt-jahanak"><span class="t-fa">مشاهده سایت</span><span class="t-en">Visit site</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></article><article class="tile card reveal c6 project" style="--d:1" data-mm><div class="card-tab"><span class="file-ic" aria-hidden="true">{}</span>cita.ts</div><a class="project-thumb" tabindex="-1" aria-hidden="true" href="https://cita.ir/" target="_blank" rel="noopener noreferrer"><span class="chrome"><i></i><i></i><i></i></span><img src="assets/projects/cita.webp" width="800" height="500" loading="lazy" decoding="async" alt="صفحه‌ی اصلی سایت سیتا برای رزرو هتل" data-alt-fa="صفحه‌ی اصلی سایت سیتا برای رزرو هتل" data-alt-en="Cita hotel booking homepage"></a>
+          <div class="code lines" dir="ltr"><div class="ln"><span class="kw">export const</span> <span class="v">cita</span><span class="p">:</span> <span class="t">Project</span> <span class="p">=</span> <span class="p">{</span></div><div class="ln">  <span class="k">"name"</span><span class="p">:</span> <span class="s">"<bdi><span class="t-fa">سیتا</span><span class="t-en">Cita</span></bdi>"</span><span class="p">,</span></div><div class="ln">  <span class="k">"url"</span><span class="p">:</span> <a class="s" lang="en" href="https://cita.ir/" target="_blank" rel="noopener noreferrer">"cita.ir"</a><span class="p">,</span></div><div class="ln">  <span class="k">"stack"</span><span class="p">:</span> <span class="p">[</span><span class="s">"Angular"</span><span class="p">]</span><span class="p">,</span></div><div class="ln"><span class="p">};</span></div></div>
+          <div class="project-body"><h3 class="project-title" id="pt-cita"><span class="t-fa">سیتا</span><span class="t-en">Cita</span></h3><p class="project-desc"><span class="t-fa">سامانه‌ی رزرو هتل‌های داخلی و خارجی با پشتیبانی ۲۴ ساعته.</span><span class="t-en">A booking platform for domestic and international hotels, with 24-hour support.</span></p>
+          <a class="project-link" href="https://cita.ir/" target="_blank" rel="noopener noreferrer" aria-labelledby="pt-cita"><span class="t-fa">مشاهده سایت</span><span class="t-en">Visit site</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></article><article class="tile card reveal c6 project" style="--d:0" data-mm><div class="card-tab"><span class="file-ic" aria-hidden="true">{}</span>charge-ban.ts</div><a class="project-thumb" tabindex="-1" aria-hidden="true" href="https://charge-ban.ir/" target="_blank" rel="noopener noreferrer"><span class="chrome"><i></i><i></i><i></i></span><img src="assets/projects/charge-ban.webp" width="800" height="500" loading="lazy" decoding="async" alt=""></a>
+          <div class="code lines" dir="ltr"><div class="ln"><span class="kw">export const</span> <span class="v">charge_ban</span><span class="p">:</span> <span class="t">Project</span> <span class="p">=</span> <span class="p">{</span></div><div class="ln">  <span class="k">"name"</span><span class="p">:</span> <span class="s">"<bdi><span class="t-fa">شارژ‌بان</span><span class="t-en">Charge-Ban</span></bdi>"</span><span class="p">,</span></div><div class="ln">  <span class="k">"url"</span><span class="p">:</span> <a class="s" lang="en" href="https://charge-ban.ir/" target="_blank" rel="noopener noreferrer">"charge-ban.ir"</a><span class="p">,</span></div><div class="ln"><span class="p">};</span></div></div>
+          <div class="project-body"><h3 class="project-title" id="pt-charge-ban"><span class="t-fa">شارژ‌بان</span><span class="t-en">Charge-Ban</span></h3><p class="project-desc"><span class="t-fa">یکی از پروژه‌هایی که در بخش فرانت‌اند روی آن کار کرده‌ام.</span><span class="t-en">One of the projects I worked on as a frontend developer.</span></p>
+          <a class="project-link" href="https://charge-ban.ir/" target="_blank" rel="noopener noreferrer" aria-labelledby="pt-charge-ban"><span class="t-fa">مشاهده سایت</span><span class="t-en">Visit site</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></article><article class="tile card reveal c6 project" style="--d:1" data-mm><div class="card-tab"><span class="file-ic" aria-hidden="true">{}</span>alibabapashmak.ts</div><a class="project-thumb" tabindex="-1" aria-hidden="true" href="https://alibabapashmak.com/" target="_blank" rel="noopener noreferrer"><span class="chrome"><i></i><i></i><i></i></span><img src="assets/projects/alibabapashmak.webp" width="800" height="500" loading="lazy" decoding="async" alt="صفحه‌ی اصلی فروشگاه پشمک علی‌بابا" data-alt-fa="صفحه‌ی اصلی فروشگاه پشمک علی‌بابا" data-alt-en="Ali Baba Cotton Candy store homepage"></a>
+          <div class="code lines" dir="ltr"><div class="ln"><span class="kw">export const</span> <span class="v">alibabapashmak</span><span class="p">:</span> <span class="t">Project</span> <span class="p">=</span> <span class="p">{</span></div><div class="ln">  <span class="k">"name"</span><span class="p">:</span> <span class="s">"<bdi><span class="t-fa">پشمک علی‌بابا</span><span class="t-en">Ali Baba Cotton Candy</span></bdi>"</span><span class="p">,</span></div><div class="ln">  <span class="k">"url"</span><span class="p">:</span> <a class="s" lang="en" href="https://alibabapashmak.com/" target="_blank" rel="noopener noreferrer">"alibabapashmak.com"</a><span class="p">,</span></div><div class="ln">  <span class="k">"stack"</span><span class="p">:</span> <span class="p">[</span><span class="s">"WordPress"</span><span class="p">]</span><span class="p">,</span></div><div class="ln"><span class="p">};</span></div></div>
+          <div class="project-body"><h3 class="project-title" id="pt-alibabapashmak"><span class="t-fa">پشمک علی‌بابا</span><span class="t-en">Ali Baba Cotton Candy</span></h3><p class="project-desc"><span class="t-fa">فروشگاه اینترنتی پشمک علی‌بابا، تولیدکننده‌ی پشمک در استان چهارمحال و بختیاری.</span><span class="t-en">Online store of Ali Baba Cotton Candy, a cotton candy producer in Chaharmahal and Bakhtiari province.</span></p>
+          <a class="project-link" href="https://alibabapashmak.com/" target="_blank" rel="noopener noreferrer" aria-labelledby="pt-alibabapashmak"><span class="t-fa">مشاهده سایت</span><span class="t-en">Visit site</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></article><article class="tile card reveal c6 project" style="--d:0" data-mm><div class="card-tab"><span class="file-ic" aria-hidden="true">{}</span>avacard.ts</div><a class="project-thumb" tabindex="-1" aria-hidden="true" href="https://app.avacard.ir/" target="_blank" rel="noopener noreferrer"><span class="chrome"><i></i><i></i><i></i></span><img src="assets/projects/avacard.webp" width="800" height="500" loading="lazy" decoding="async" alt=""></a>
+          <div class="code lines" dir="ltr"><div class="ln"><span class="kw">export const</span> <span class="v">avacard</span><span class="p">:</span> <span class="t">Project</span> <span class="p">=</span> <span class="p">{</span></div><div class="ln">  <span class="k">"name"</span><span class="p">:</span> <span class="s">"<bdi><span class="t-fa">آوا کارت</span><span class="t-en">AvaCard</span></bdi>"</span><span class="p">,</span></div><div class="ln">  <span class="k">"url"</span><span class="p">:</span> <a class="s" lang="en" href="https://app.avacard.ir/" target="_blank" rel="noopener noreferrer">"app.avacard.ir"</a><span class="p">,</span></div><div class="ln"><span class="p">};</span></div></div>
+          <div class="project-body"><h3 class="project-title" id="pt-avacard"><span class="t-fa">آوا کارت</span><span class="t-en">AvaCard</span></h3><p class="project-desc"><span class="t-fa">یکی از پروژه‌هایی که در بخش فرانت‌اند روی آن کار کرده‌ام.</span><span class="t-en">One of the projects I worked on as a frontend developer.</span></p>
+          <a class="project-link" href="https://app.avacard.ir/" target="_blank" rel="noopener noreferrer" aria-labelledby="pt-avacard"><span class="t-fa">مشاهده سایت</span><span class="t-en">Visit site</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></article><article class="tile card reveal c6 project" style="--d:1" data-mm><div class="card-tab"><span class="file-ic" aria-hidden="true">{}</span>tport.ts</div><a class="project-thumb" tabindex="-1" aria-hidden="true" href="https://app.tport.ir/" target="_blank" rel="noopener noreferrer"><span class="chrome"><i></i><i></i><i></i></span><img src="assets/projects/tport.webp" width="800" height="500" loading="lazy" decoding="async" alt="صفحه‌ی ورود سامانه‌ی تیپورت" data-alt-fa="صفحه‌ی ورود سامانه‌ی تیپورت" data-alt-en="TPORT platform login page"></a>
+          <div class="code lines" dir="ltr"><div class="ln"><span class="kw">export const</span> <span class="v">tport</span><span class="p">:</span> <span class="t">Project</span> <span class="p">=</span> <span class="p">{</span></div><div class="ln">  <span class="k">"name"</span><span class="p">:</span> <span class="s">"<bdi><span class="t-fa">تیپورت</span><span class="t-en">TPORT</span></bdi>"</span><span class="p">,</span></div><div class="ln">  <span class="k">"url"</span><span class="p">:</span> <a class="s" lang="en" href="https://app.tport.ir/" target="_blank" rel="noopener noreferrer">"app.tport.ir"</a><span class="p">,</span></div><div class="ln">  <span class="k">"stack"</span><span class="p">:</span> <span class="p">[</span><span class="s">"Angular"</span><span class="p">]</span><span class="p">,</span></div><div class="ln"><span class="p">};</span></div></div>
+          <div class="project-body"><h3 class="project-title" id="pt-tport"><span class="t-fa">تیپورت</span><span class="t-en">TPORT</span></h3><p class="project-desc"><span class="t-fa">سامانه‌ی تیپورت، متعلق به شرکت فناوران گردشگری سرآمد.</span><span class="t-en">The TPORT platform, owned by Sarāmad Tourism Technology Company.</span></p>
+          <a class="project-link" href="https://app.tport.ir/" target="_blank" rel="noopener noreferrer" aria-labelledby="pt-tport"><span class="t-fa">مشاهده سایت</span><span class="t-en">Visit site</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div></article></div>
+      <p class="projects-more reveal"><span class="t-fa">و پروژه‌های دیگر…</span><span class="t-en">And more…</span> <a href="https://github.com/ErfanRaoofi" target="_blank" rel="noopener noreferrer"><span class="t-fa">مشاهده در گیت‌هاب</span><span class="t-en">See them on GitHub</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></p>
+      </div></section>
+    <section class="section" id="contact" aria-labelledby="contact-title"><div class="container-in">
+      <div class="bento">
+        <div class="tile c5 contact-head reveal" data-mm><p class="section-kicker"><span class="t-fa">۰۵ — ارتباط</span><span class="t-en">05 — Contact</span></p><h2 class="section-title" id="contact-title"><span class="t-fa">بیایید با هم کار کنیم</span><span class="t-en">Let’s work together</span></h2><p class="section-sub"><span class="t-fa">برای همکاری در پروژه‌های فرانت‌اند یا گفت‌وگو درباره Angular، از راه‌های زیر با من در تماس باشید.</span><span class="t-en">For frontend collaborations or a chat about Angular, reach me through any of the channels below.</span></p></div>
+        <div class="tile contact-box c7 reveal" style="--d:1" data-mm><div class="card-tab"><span class="file-ic" aria-hidden="true">{}</span>contact.ts</div><ul class="contact-list"><li class="reveal" style="--d:0"><a class="contact-item" href="mailto:erfan.raoofi@gmail.com"><span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span class="contact-text"><span class="contact-label"><span class="t-fa">ایمیل</span><span class="t-en">Email</span></span><span class="contact-value" lang="en">erfan.raoofi@gmail.com</span></span><svg class="contact-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li><li class="reveal" style="--d:1"><a class="contact-item" href="https://github.com/ErfanRaoofi" target="_blank" rel="noopener noreferrer"><span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><span class="contact-text"><span class="contact-label"><span lang="en">GitHub</span></span><span class="contact-value" lang="en">github.com/ErfanRaoofi</span></span><svg class="contact-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li><li class="reveal" style="--d:2"><a class="contact-item" href="https://www.linkedin.com/in/erfan-raoofi-9a43a3211/" target="_blank" rel="noopener noreferrer"><span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span><span class="contact-text"><span class="contact-label"><span lang="en">LinkedIn</span></span><span class="contact-value" lang="en">linkedin.com/in/<wbr>erfan&#8209;raoofi&#8209;9a43a3211</span></span><svg class="contact-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li></ul></div>
+      </div></div></section>
+    <footer class="site-footer"><p class="footer-copy">© <span id="year">2026</span> <span class="t-fa">عرفان رئوفی. تمامی حقوق محفوظ است.</span><span class="t-en">Erfan Raoofi. All rights reserved.</span></p>
+      <a class="footer-top" href="#top"><span class="t-fa">بازگشت به بالا</span><span class="t-en">Back to top</span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a></footer>
   </main>
 
-  <!-- ======================= FOOTER ======================= -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="footer-copy">
-        © <span id="year">2026</span>
-        <span class="t-fa">عرفان رئوفی. تمامی حقوق محفوظ است.</span>
-        <span class="t-en">Erfan Raoofi. All rights reserved.</span>
-      </p>
-      <a class="footer-top" href="#top">
-        <span class="t-fa">بازگشت به بالا</span><span class="t-en">Back to top</span>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-      </a>
-    </div>
-  </footer>
+  <footer class="statusbar" aria-hidden="true" dir="ltr"><span class="sb-l"><span lang="en">⎇ main</span></span><span class="sb-c" id="sb-pos" lang="en">Ln 1, Col 1</span><span class="sb-r"><span lang="en">UTF-8</span><span id="sb-lang" lang="en">FA</span></span></footer>
 
+  <div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+    <div class="pal-box"><input id="pal-input" type="text" autocomplete="off" spellcheck="false" aria-controls="pal-list" aria-label="Command palette"><ul id="pal-list" role="listbox"></ul>
+    <p class="pal-hint" id="pal-hint"></p></div>
+  </div>
   <script src="js/main.js" defer></script>
 </body>
 </html>
