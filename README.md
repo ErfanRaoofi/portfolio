@@ -54,7 +54,7 @@ erfan-site/
 
 ## تنظیمات سئو
 
-در بالای `index.html` عبارت `https://YOUR-DOMAIN.example/` را (در `canonical` و `og:image`) با آدرس واقعی سایت عوض کنید.
+آدرس سایت (`https://erfanraoofi.ir/`) در `canonical` و `og:image` بالای `index.html` تنظیم شده است.
 
 ## مشاهده‌ی سایت روی کامپیوتر
 
