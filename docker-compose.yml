@@ -2,6 +2,8 @@ services:
   erfan-site:
     build: .
     image: erfan-site:latest
+    # Always rebuild from the repo on deploy so Portainer's "Pull and redeploy" picks up new commits.
+    pull_policy: build
     container_name: erfan-site
     restart: unless-stopped
     ports:
