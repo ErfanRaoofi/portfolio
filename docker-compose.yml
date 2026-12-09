@@ -1,0 +1,16 @@
+services:
+  erfan-site:
+    build: .
+    image: erfan-site:latest
+    container_name: erfan-site
+    restart: unless-stopped
+    ports:
+      # Host port : container port (nginx listens on 80 inside the container).
+      # Change the left number (8080) if that port is already used on the server.
+      - "8080:80"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
