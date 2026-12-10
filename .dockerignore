@@ -6,8 +6,6 @@ README.md
 Dockerfile
 docker-compose.yml
 
-# Original large photo (the page uses the optimized .webp/.jpg versions)
-assets/erfan-headshot.png
 
 # Misc
 .DS_Store
